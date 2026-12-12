@@ -1,0 +1,8 @@
+{
+  "scope": "从 kact 抽取工作流 YAML，增加键行号和重复键诊断。仅覆盖工作流子集，不作完整 YAML 规范承诺。",
+  "domain": "枚举两个小写单字符键各 a..h 的全部配对。重复键必须报错，其他映射保留两个值。",
+  "mutant": [
+    "            if existing >= 0 { return set_err(p, st, str(\"duplicate key lines \", p.vals[existing].keyline, \" and \", keyline)); }",
+    "            if existing < -1 { return set_err(p, st, str(\"duplicate key lines \", p.vals[existing].keyline, \" and \", keyline)); }"
+  ]
+}
